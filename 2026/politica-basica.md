@@ -99,6 +99,9 @@ género, sexo, etnia, orientación sexual, etcétera.
 Entre ellas se combinan para marcar los privilegios de ciertas personas,
 y también para apilar la opresión sobre otras.
 
+Nuestra regla de proteger a la gente vulnerable nos puede aportar una visión nueva sobre la interseccionalidad:
+cuantas más categorías de vulnerabilidad, más hay que proteger a las personas que engloban.
+
 ### Extremismos
 
 Nuestras reglas indican que hay que favorecer a ciertas personas frente a otras,
@@ -120,7 +123,7 @@ guardias civiles, y secuestró a industriales en el país vasco.
 
 # Conclusión
 
-Soy un firme creyente de que 
+Soy un firme creyente en el entendimiento entre las gentes.
 
 En estos tiempos oscuros de polarización y votos radicales,
 entenderse es fundamental.
