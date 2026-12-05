@@ -10,15 +10,38 @@ image: https://pinchito.es/2026/pics/politica-atenas.jpg
 ---
 
 ¿Cómo se distingue la izquierda de la derecha?
-Is it possible to complete a trip around the world with an autonomous drone?
-And under 80 days?
-Today we will explore this crazy project that would make
-[Jules Verne proud](https://en.wikipedia.org/wiki/Around_the_World_in_Eighty_Days).
-And we will try to figure out if it can be done with a relatively modest budget.
+¿Cuáles son las creencias fundamentales que impiden que los partidos políticos se entiendan?
+¿Cómo podemos llegar a un entendimiento global que nos permita avanzar unidos?
 
-![La escuela de Atenas. Obra de Raffaello, expuesta en el museo del prado.](pics/avis-lxxx-concept.jpg "A realistic airship with a sunset behind. It features a solar panel on top, and fins on the sides and on top. Lighting is not consistent at all. Apologies for the AI-generated image, but I think it conveys the essence of the project better than one of my sketches.")
+![Promulgación de la Constitución de 1812. Obra de Salvador Viniegra, expuesta en el museo de las Cortes de Cádiz.](pics/politica-cortes-cadiz.jpg "Aprobación de la constitución de 1812. Una gran sala llena de personajes con ropas elegantes al estilo del siglo XIX vitorean, mientras un hombre lee de un libro. Al fondo el escudo de España y un letrero donde pone 1812.")
 
-# Un grado de libertad
+## Izquierdas y derechas
+
+No es tan fácil como podría pensarse distinguir ambos lados del espectro político
+basándose en sus principios.
+Las diferentes historias locales han llevado a que los partidos políticos
+tengan idearios muy diferentes.
+
+Por ejemplo, en España y otros países católicos mediterráneos
+la derecha ha sido históricamente reaccionaria,
+y la izquierda ha tendido a la apertura económica.
+En Inglaterra y Estados Unidos la tendencia ha sido la inversa,
+con los partidos de derechas impulsando la globalización.
+
+Tampoco la democracia es un marcador universal de izquierdas:
+es cierto que muchas dictaduras han tendido hacia la derecha,
+como Franco en España o Pinochet en Chile.
+Pero el comunismo trajo casos terribles de gobiernos oligarcas,
+controlados por unos pocos y donde la mayoría no tenía ni voz ni voto.
+
+La _igualdad social_ es un marcador prominente de la izquierda,
+y aparece en la entradilla del artículo
+["izquierda política" de la Wikipedia](https://es.wikipedia.org/wiki/Izquierda_pol%C3%ADtica).
+Pero no puede darse como único criterio;
+muchos partidos de derecha defienden la democracia a muerte,
+junto con la movilidad social y la igualdad de oportunidades.
+
+## Un grado de libertad
 
 En [Las tres leyes de la humánica (en inglés)](/2025/three-laws-humanics)
 he publicado un burdo intento por resumir las reglas que dirigen el comportamiento humano:
@@ -62,37 +85,47 @@ De forma básica:
 la izquierda antepone por principio proteger a la gente vulnerable,
 mientras que la derecha tiende a preferir siempre a la gente cercana.
 
-## Izquierdas y derechas
-
-No es tan fácil como podría pensarse distinguir ambos lados del espectro político
-basándose en sus principios.
-Las diferentes historias locales han llevado a que los partidos políticos
-tengan idearios muy diferentes.
-
-Por ejemplo, en España y otros países católicos mediterráneos
-la derecha ha sido históricamente reaccionaria,
-y la izquierda ha tendido a la apertura económica.
-En Inglaterra y Estados Unidos la tendencia ha sido la inversa,
-con los partidos de derecha impulsando la globalización.
-
 ## Casos prácticos
 
 ### Herencias
 
 Un punto de división marcado 
 
+### Interseccionalidad
+
+La [teoría de la interseccionalidad (wikipedia)](https://es.wikipedia.org/wiki/Interseccionalidad)
+propone que hay varias categorías interrelacionadas:
+género, sexo, etnia, orientación sexual, etcétera.
+Entre ellas se combinan para marcar los privilegios de ciertas personas,
+y también para apilar la opresión sobre otras.
+
+### Extremismos
+
+Nuestras reglas indican que hay que favorecer a ciertas personas frente a otras,
+pero nunca activamente perjudicar a nadie.
+
+Sin embargo, ciertos movimientos políticos creen que es necesario perjudicar a cierta gente,
+con la que no se está de acuerdo,
+pero además se pretende que su bienestar es incompatible con nuestros principios.
+
+Así, la extrema derecha en estos últimos tiempos ha tomado la bandera de la remigración:
+no sólo no favorecer a los inmigrantes a nuestro país,
+y no admitir a más gente de fuera,
+sino además expulsar a los que ya han llegado.
+
+La extrema izquierda, por su parte, aboga por coartar o incluso por asesinar a los poderes opresores,
+porque son incompatibles con sus fines.
+En España, por ejemplo, sufrimos al partido terrorista ETA que asesinó a cientos de militares,
+guardias civiles, y secuestró a industriales en el país vasco.
+
 # Conclusión
 
-Yes, it should be possible to fly an airship drone around the world in less than 80 days.
-There are many challenges that may require time and money to solve,
-but no fundamental issue that prevents a successful circumnavigation in principle.
-Personally it has been fun to study the feasibility of the Avis Lxxx project.
-I hope it was also entertaining to read about it.
+Soy un firme creyente de que 
+
+En estos tiempos oscuros de polarización y votos radicales,
+entenderse es fundamental.
 
 ## Agradecimientos
 
-Thanks to Carlos Santisteban, Juan Searle and many others for their insightful feedback.
-Thanks to my friends at [MakeSpace Madrid](https://makespacemadrid.org/)
-for the interesting discussions:
-in particular David, Pablo, José David, Sink, and Javi who have had to indulge my crazy ideas.
+Gracias a Esther, Lucía, Rodri, Diego, Carlos y otra gente que ha tenido que aguantar mis diatribas.
 
