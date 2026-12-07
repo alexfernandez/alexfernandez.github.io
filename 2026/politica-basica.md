@@ -100,7 +100,8 @@ Entre ellas se combinan para marcar los privilegios de ciertas personas,
 y también para apilar la opresión sobre otras.
 
 Nuestra regla de proteger a la gente vulnerable nos puede aportar una visión nueva sobre la interseccionalidad:
-cuantas más categorías de vulnerabilidad, más hay que proteger a las personas que engloban.
+cuantas más categorías de vulnerabilidad,
+más hay que proteger a las personas que engloban.
 
 ### Extremismos
 
@@ -124,6 +125,11 @@ guardias civiles, y secuestró a industriales en el país vasco.
 # Conclusión
 
 Soy un firme creyente en el entendimiento entre las gentes.
+Es fácil mantener la enemistad contra gente de otras ideologías,
+pero si entendemos de dónde vienen, seguramente sea más fácil llegar a un encuentro.
+
+¿Cómo enemistarse con alguien porque quiere proteger a su gente más cercana?
+¿O porque quiere cuidar a la gente vulnerable?
 
 En estos tiempos oscuros de polarización y votos radicales,
 entenderse es fundamental.
